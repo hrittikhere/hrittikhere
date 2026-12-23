@@ -20,6 +20,7 @@ My best days are when I can make an impact in the communities I'm part of, wheth
 
 ### Latest YouTube Videos 📺
 <!-- YOUTUBE:START -->
+- [vCluster Stacks in Action | Deploy NVIDIA Dynamo on Kubernetes](https://youtu.be/OfiorL8NqqQ?si=iwywHf6k7RwTL2Q3)
 - [The Docker Captain Gossip: Docker Model Runner with Saloni](https://www.youtube.com/watch?v=8ghmJg3ArOc)
 - [The Docker Captain Gossip: Docker Hardened Image with Sagar](https://www.youtube.com/watch?v=tdxUgO5ONsM)
 - [The Docker Captain Gossip: Docker MCP Catalog with Shivay Lamba](https://www.youtube.com/watch?v=uBdtC3r92rg)
