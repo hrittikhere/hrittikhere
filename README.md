@@ -40,9 +40,7 @@ My best days are when I can make an impact in the communities I'm part of, wheth
 
 [More writing →](https://hrittikhere.com/posts)
 
-![Dancing dog](tenor.gif) ![Dancing dog](tenor.gif)
-
-Paws and deploy 🐾
+<img src="tenor.gif" alt="Dancing dog" align="middle"> Paws and deploy 🐾 <img src="tenor.gif" alt="Dancing dog" align="middle">
 
 
 [twitter]: https://twitter.com/hrittikhere
