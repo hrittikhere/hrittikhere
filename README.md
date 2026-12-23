@@ -1,22 +1,20 @@
-<h1 align="center">Hey <img src="Hi.gif" width="40px" />, Welcome to my GitHub 👨‍💻❤️</h1>
+# Hey, I'm Hrittik 👋
 
-I am a pre final year computer science student who’s a software engineer before university hours and a content strategist/creator/evangelist after university hours. I focus on scalability with a passion for performance and simplicity.
+I'm the Founding Platform Advocate at vCluster Labs, working at the intersection of AI infrastructure, Kubernetes, and developer relations. I help engineering teams understand, build, and scale infrastructure for AI workloads while growing developer communities.
 
-My best days are when I find ways to create impact in the communities I am a part of either by code, content or mentorship. My best projects are the ones that helped my users with their needs and my customers achieve their goals.
+My work focuses on AI inference, GPU scheduling, resource utilization, and multi-tenant infrastructure. I experiment with technologies like NVIDIA Dynamo and vLLM, sharing what I learn through technical articles, hands-on demos, and talks.
 
-Don’t hesitate to reach out if you’re interested in getting to know my endeavors, working with me, or just chatting over a cup of coffee.
+I'm a keynote speaker, CNCF and AAIF Ambassador, and Docker Captain. I've spoken at KubeCon + CloudNativeCon, Kubernetes Community Days, MCP Dev Summit, and Open Source Summit. I also launched the vCluster Ambassador Program, helping community members grow as contributors, authors, and speakers. I'm a Google Venkat Scholar and hold CKA, KCNA, and PCA certifications.
+
+My best days are when I can make an impact in the communities I'm part of, whether through building, writing, speaking, or mentoring. If you're working on AI infrastructure or developer ecosystems, or want to chat about distributed systems over coffee, I'd love to connect.
+
+[Explore my talks](https://hrittikhere.com/talks) · [Read my writing](https://hrittikhere.com/posts)
+
+### Connect with me 🌍
+
+[Website](https://hrittikhere.com) · [LinkedIn][linkedin] · [YouTube][youtube] · [X][twitter]
 
 
-### Connect with me 🌏
-
-[<img align="left" alt=" LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt=" MLSA" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/microsoft.svg" />][MLSA]
-[<img align="left" alt=" YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt=" Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-
-
-<br />
-<br />
 
 ---
 
@@ -32,37 +30,15 @@ Don’t hesitate to reach out if you’re interested in getting to know my endea
 
 
 
-### Latest Blog Posts 📝
-- [How to use Kubernetes events for effective alerting and monitoring | Grafana Labs](https://grafana.com/blog/2023/01/23/how-to-use-kubernetes-events-for-effective-alerting-and-monitoring/)
-- [How to SSH into a Docker container | Tailscale ](https://tailscale.com/learn/ssh-into-docker-container/)
-- [Profiling Go Code with GoLand | JetBrains ](https://blog.jetbrains.com/go/2023/02/02/profiling-go-code-with-goland/)
-- [Understanding Fuzz Testing in Go | JetBrains ](https://blog.jetbrains.com/go/2022/12/14/understanding-fuzz-testing-in-go/)
-- [Managing Your Hyperconverged Network with Harvester | SUSE ](https://www.suse.com/c/rancher_blog/managing-your-hyperconverged-network-with-harvester/)
-- [How to Deploy Postgres on Kubernetes](https://www.containiq.com/post/deploy-postgres-on-kubernetes)
-- [Kubernetes Taints and Tolerations | Ultimate Guide and Best Practices](https://www.containiq.com/post/kubernetes-taints-and-tolerations)
-- [Working With Kubernetes Objects | Cheat Sheet & Tutorial](https://www.containiq.com/post/kubernetes-objects)
-- [5 Ways to Access Kubernetes Clusters | Loft Labs ](https://loft.sh/blog/5-ways-to-access-kubernetes-clusters/)
-- [Using Jaeger vs. Prometheus | Differences & Use Cases](https://www.containiq.com/post/jaeger-vs-prometheus)
+### Selected writing 📝
 
-▶ [...more Blogs here](https://hrittikhere.github.io/blogs/)
+- [Prove Your AI Agent Guardrails Work](https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/) — Docker
+- [Building an AI Factory on Kubernetes](https://www.cncf.io/blog/2026/08/27/building-an-ai-factory-on-kubernetes/) — CNCF
+- [Topology-Aware GPU scheduling with KAI Scheduler](https://hrittikhere.com/posts/kubernetes-topology-aware-scheduling-kai)
+- [Introducing and a Deep Dive Into Dynamo with vCluster](https://www.vcluster.com/blog/nvidia-dynamo-with-vcluster) — vCluster
+- [Stop Re-downloading Your Models: A Practical Guide to Model Caching on Kubernetes with GKE](https://hrittikhere.com/posts/model-caching-kubernetes-gke)
 
-
-<br />
-<br />
-<h3 align="center">Show some &nbsp;❤️&nbsp; | ⭐ this Repository</h3>
-
----
-<img align="left" alt="Dog" width="" src="tenor.gif" />
-<img align="right" alt="Dog" width="" src="tenor.gif" />
-<p align="center"> 
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/hritikhere/count.svg" />
-</p>
-
-<br />
-<br />
-
----
+[More writing →](https://hrittikhere.com/posts)
 
 
 [twitter]: https://twitter.com/hrittikhere
